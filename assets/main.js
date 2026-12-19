@@ -22,7 +22,7 @@
   const groups = [
     ['.intro', '.intro-top > *, .facts li'],
     ['.showcase', '.showcase-h, .panel'],
-    ['.process', '.process h2'],
+    ['.ai', '.ai h2, .ai-row > *, .ai-sub, .steps li, .effects li, .ai .button'],
     ['.services', '.services h2'],
     ['.about', '.about-h, .about-facts > div, .about-text, .about-word, .record li'],
     ['.faq', '.faq-head h2, .qa h3, .qa p'],
@@ -38,11 +38,6 @@
       });
     });
   });
-  const stages = document.querySelector('.stages');
-  if (stages) {
-    stages.querySelectorAll('.stage').forEach((s, n) => s.style.setProperty('--n', n));
-    targets.push(stages);
-  }
   if ('IntersectionObserver' in window && !reduce) {
     const io = new IntersectionObserver(entries => {
       entries.forEach(e => {
